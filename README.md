@@ -1,6 +1,14 @@
 # Parres Agenda
 
-Aplicación local para gestionar citas de Parres Centro Parasanitario. Los datos se guardan en el almacenamiento local del dispositivo y no se sincronizan entre dispositivos.
+Aplicación para gestionar citas de Parres Centro Parasanitario. Sin conectar el backend, los datos se guardan en el almacenamiento local del dispositivo y no se sincronizan entre dispositivos.
+
+## Contactos y recordatorios de WhatsApp
+
+En Android, **Elegir contacto del móvil** abre el selector del sistema y copia únicamente el nombre y el teléfono elegidos. El permiso de solo lectura se solicita al usar esta función; no se importa la agenda completa ni se solicita permiso para modificar contactos.
+
+Los recordatorios automáticos se preparan en `backend/` y requieren desplegar `render.yaml`, conectar la aplicación desde **Ajustes y datos** y configurar las credenciales de WhatsApp Business Platform y una plantilla de mensaje aprobada por Meta. El backend envía solo a personas con consentimiento registrado y no recibe nombres completos, notas ni información del servicio. Sin estas configuraciones, no se envía ningún mensaje; el envío manual existente sigue disponible.
+
+Consulta [`backend/README.md`](backend/README.md) para desplegar y configurar el backend. Las claves de Meta solo deben guardarse como secretos del backend, nunca en la aplicación.
 
 ## Descargar para Android
 
