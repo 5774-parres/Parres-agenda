@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: parres-agenda-api
+    runtime: node
+    region: frankfurt
+    plan: starter
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: parres-agenda-db
+          property: connectionString
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: WHATSAPP_ACCESS_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: WHATSAPP_TEMPLATE_NAME
+        sync: false
+      - key: WHATSAPP_LANGUAGE_CODE
+        sync: false
+      - key: WHATSAPP_GRAPH_API_VERSION
+        sync: false
+
+databases:
+  - name: parres-agenda-db
+    region: frankfurt
+    plan: basic-256mb
+    databaseName: parres_agenda
+    user: parres_agenda

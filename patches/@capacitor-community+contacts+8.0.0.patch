@@ -1,0 +1,13 @@
+diff --git a/node_modules/@capacitor-community/contacts/android/src/main/java/getcapacitor/community/contacts/ContactsPlugin.java b/node_modules/@capacitor-community/contacts/android/src/main/java/getcapacitor/community/contacts/ContactsPlugin.java
+index 0ef641d..316d329 100644
+--- a/node_modules/@capacitor-community/contacts/android/src/main/java/getcapacitor/community/contacts/ContactsPlugin.java
++++ b/node_modules/@capacitor-community/contacts/android/src/main/java/getcapacitor/community/contacts/ContactsPlugin.java
+@@ -24,7 +24,7 @@ import java.util.concurrent.Executors;
+ 
+ @CapacitorPlugin(
+     name = "Contacts",
+-    permissions = { @Permission(strings = { Manifest.permission.READ_CONTACTS, Manifest.permission.WRITE_CONTACTS }, alias = "contacts") }
++    permissions = { @Permission(strings = { Manifest.permission.READ_CONTACTS }, alias = "contacts") }
+ )
+ public class ContactsPlugin extends Plugin {
+ 

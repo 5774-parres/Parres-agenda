@@ -4,7 +4,8 @@
   "description": "Agenda privada local para Parres Centro Parasanitario",
   "main": "index.js",
   "scripts": {
-    "build:web": "mkdir -p www && cp index.html www/index.html"
+    "build:web": "vite build --outDir www --emptyOutDir",
+    "postinstall": "patch-package"
   },
   "repository": {
     "type": "git",
@@ -19,10 +20,13 @@
   },
   "homepage": "https://github.com/5774-parres/Parres-agenda#readme",
   "dependencies": {
+    "@capacitor-community/contacts": "^8.0.0",
     "@capacitor/android": "^8.7.1",
     "@capacitor/core": "^8.7.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.7.1"
+    "@capacitor/cli": "^8.7.1",
+    "patch-package": "^8.0.1",
+    "vite": "^8.4.2"
   }
 }
