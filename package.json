@@ -4,7 +4,8 @@
   "description": "Agenda privada local para Parres Centro Parasanitario",
   "main": "index.js",
   "scripts": {
-    "build:web": "mkdir -p www && cp index.html www/index.html"
+    "build:web": "mkdir -p www && cp index.html sync.js www/",
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
